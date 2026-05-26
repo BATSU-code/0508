@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="description" content="flexレイアウト">
+        <title>flexレイアウト</title>
+        <link rel="stylesheet" hlef ="style.css">
+    </head>
+    <body>
+    
+    </body>
+</html>
